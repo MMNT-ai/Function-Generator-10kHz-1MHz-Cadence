@@ -1,0 +1,14 @@
+# Cadence / ADE
+*.cdslck
+*.cdslck.*
+sch.oa-
+hierDesign.oa-
+adexl/
+*.rdb
+*.log
+thumbnail_*.png
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
