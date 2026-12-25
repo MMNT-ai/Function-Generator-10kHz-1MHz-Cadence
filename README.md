@@ -87,3 +87,9 @@ Design equations, component sizing, DFT/THD worked calculation, and the full sen
 ## License
 
 MIT — see [`LICENSE`](LICENSE).
+
+---
+## Mohamed Mostafa Nasr
+Electronics & Communications Engineering student working across Analog IC Design, Verilog/RTL, DSP, Embedded/IoT, and AI.
+- GitHub: [github.com/MMNT-ai](https://github.com/MMNT-ai)
+- LinkedIn: [linkedin.com/in/mohamed-mostafa-0b732234a](https://www.linkedin.com/in/mohamed-mostafa-0b732234a)
